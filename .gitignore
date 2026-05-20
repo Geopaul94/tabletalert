@@ -1,0 +1,27 @@
+# Gradle
+.gradle/
+build/
+*.gradle.kts.dsl.lock
+
+# Local config (contains SDK path — never commit)
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+*.iws
+*.ipr
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Keystore / signing
+*.jks
+*.keystore
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Kotlin build cache
+.kotlin/
