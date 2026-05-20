@@ -15,9 +15,10 @@ captures/
 .externalNativeBuild/
 .cxx/
 
-# Keystore / signing
+# Keystore / signing — NEVER commit these
 *.jks
 *.keystore
+keystore.properties
 
 # OS
 .DS_Store
