@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">MediCare</string>
+    <string name="app_name">TabletAlert</string>
     <string name="home">Home</string>
     <string name="add_medicine">Add Medicine</string>
     <string name="history">History</string>

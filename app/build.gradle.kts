@@ -16,11 +16,11 @@ val keystoreProperties = Properties().apply {
 }
 
 android {
-    namespace = "com.medicare.app"
+    namespace = "com.gp.tabletalert"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.medicare.app"
+        applicationId = "com.gp.tabletalert"
         minSdk = 26
         targetSdk = 35
         versionCode = 1
